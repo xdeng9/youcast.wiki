@@ -1,6 +1,6 @@
 Welcome to the youcast wiki!
 
-# Bluebird Design Documents
+# YouCast Design Documents
 
 * MVP list
 * Schema
