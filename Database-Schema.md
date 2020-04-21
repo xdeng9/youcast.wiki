@@ -42,4 +42,5 @@
 | video_id         | integer       | not null, indexed, foreign key |
 | created_at       | datetime      | not null |
 | updated_at       | datetime      | not null |
-* user_id reference users
+* user_id references users
+* video_id references videos
