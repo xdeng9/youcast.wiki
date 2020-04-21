@@ -1,5 +1,4 @@
 ## `users`
-
 | column name      | data type     | details  |
 | -------------    |:-------------:| --------:|
 | id               | integer       | not null, primary key|
@@ -17,9 +16,20 @@
 | title            | string        | not null |
 | duration         | integer       | not null |
 | description      | string        | not null |
+| view_count       | integer       | not null |
+| creator_id       | integer       | not null, indexed, foreign key |
+| created_at       | datetime      | not null |
+| updated_at       | datetime      | not null |
+* creator_id references users
+
+## `comments`
+| column name      | data type     | details  |
+| -------------    |:-------------:| --------:|
+| id               | integer       | not null, primary key |
+| body             | string        | not null |
+| video_id         | integer       | not null, indexed, foreign key |
 | author_id        | integer       | not null, foreign key |
 | created_at       | datetime      | not null |
 | updated_at       | datetime      | not null |
-* author_id references users
-
-## `comments`
+* video_id references videos
+* author_id reference users
