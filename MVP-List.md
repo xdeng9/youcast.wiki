@@ -1,0 +1,1 @@
+YouCast is a clone of the popular video streaming site YouTube. This application allows users to upload, view, comment, and like/dislike shared videos.
