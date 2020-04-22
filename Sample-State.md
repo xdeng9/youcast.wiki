@@ -1,3 +1,4 @@
+```jason
 {
   entities: {
     comments: {
@@ -76,3 +77,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
