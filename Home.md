@@ -4,3 +4,4 @@ Welcome to the youcast wiki!
 
 * [MVP list](https://github.com/xdeng9/youcast/wiki/MVP-List)
 * [Schema](https://github.com/xdeng9/youcast/wiki/Schema)
+* [Sample State](https://github.com/xdeng9/youcast/wiki/Sample-State)
