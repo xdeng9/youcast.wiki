@@ -30,5 +30,6 @@ API Endpoints
 
 ### `comments`
 
--   `POST /api/videos/:video_id/comments` - comment on a video
--   `DELETE /api/videos/:video_id/comments` - remove comment on a video
+-   `POST /api/videos/:video_id/comments` - add comment on a video
+-   `PATCH /api/videos/:video_id/comments/:commentId` - edit comment on a video
+-   `DELETE /api/videos/:video_id/comments/:commentId` - remove comment on a video
