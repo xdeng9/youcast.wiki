@@ -2,7 +2,7 @@ Components structure:
 - `Root`
   - `App`
      - `SideBar`
-     - `NavBar`
+     - `Header`
      - (main component)
 
 Routes and main component structure:
