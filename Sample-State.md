@@ -1,4 +1,4 @@
-```jason
+```javascript
 {
   entities: {
     comments: {
