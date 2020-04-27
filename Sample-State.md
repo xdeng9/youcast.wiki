@@ -5,20 +5,20 @@
       1: {
         id: 1,
         body: "this video is awesome!",
-        author_id: 11,
-        video_id: 7,
+        authorId: 11,
+        videoId: 7,
       },
       2: {
         id: 2,
         body: "thanks for making this great video",
-        author_id: 25,
-        video_id: 23,
+        authorId: 25,
+        videoId: 23,
       },
       3: {
         id: 3,
         body: "please like and share",
-        author_id: 11,
-        video_id: 99,
+        authorId: 11,
+        videoId: 99,
       }
     },
     users: {
@@ -27,7 +27,8 @@
         username: "demo_user",
         email: "demo_user@youcast.com",
         createdVideoIds: [1, 3],
-        likedVideoIds: [2, 4, 6]        
+        likedVideoIds: [2, 4, 6],
+        commentedVideoIds: [23,33,45]        
       },
       25: {
         id: 25,
@@ -40,17 +41,19 @@
     videos: {
        1: {
             id: 1,
-            creator_id: 1,
+            creatorId: 1,
             title: "How to make a YouTube clone",
             description: "Follow along to make a YouTube clone using react, redux, and rails",
-            length: 60
+            length: 60,
+            viewCount: 500
         },
         2: {
             id: 2,
-            creator_id: 3,
+            creatorId: 3,
             title: "How to create flappy bird in Javascript",
             description: "Let's create an awesome game together using Javascript",
-            length: 30
+            length: 30,
+            viewCount: 200
         },
     },
     likes: {
