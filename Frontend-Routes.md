@@ -24,3 +24,6 @@ Routes and main component structure:
          -   `CommentIndexItem`
 -   `/videos/:videoId/edit`
     -   `VideoForm`
+-   `/search/:query
+    -  `SearchIndex`
+        - `SearchIndexItem`
