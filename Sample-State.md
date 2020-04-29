@@ -75,7 +75,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     comment: ["comment body cannot be blank"],
   },
   session: { currentUserId: 25 }
