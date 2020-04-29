@@ -2,7 +2,7 @@ Welcome to the youcast wiki!
 
 # YouCast Design Documents
 
-[Live App](https://you-cast.herokuapp.com/#/)
+[YouCast Live](https://you-cast.herokuapp.com/#/)
 * [MVP list](https://github.com/xdeng9/youcast/wiki/MVP-List)
 * [Schema](https://github.com/xdeng9/youcast/wiki/Schema)
 * [Sample State](https://github.com/xdeng9/youcast/wiki/Sample-State)
